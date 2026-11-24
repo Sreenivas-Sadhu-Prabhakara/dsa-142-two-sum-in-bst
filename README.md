@@ -12,6 +12,13 @@ A BST's inorder is a sorted array, and "pair summing to target in a sorted array
 
 **Complexity:** O(n) time, O(n) space (O(h) with dual iterators).
 
+## Visual walkthrough
+
+Read the picture top to bottom — each numbered frame is one moment of the algorithm
+running on this repo's test example.
+
+![Step-by-step visual walkthrough](viz.svg)
+
 ## Run
 
     go test ./...   # verify
